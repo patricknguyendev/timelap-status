@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
-  "mode": "operational",
-  "checkedAt": "2026-12-01T10:46:37.660Z",
+  "mode": "incident",
+  "checkedAt": "2026-12-01T10:56:14.476Z",
   "history": [
+    {
+      "mode": "incident",
+      "at": "2026-12-01T10:56:14.476Z"
+    },
     {
       "mode": "operational",
       "at": "2026-11-28T20:40:50.954Z"
